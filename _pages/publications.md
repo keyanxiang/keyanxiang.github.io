@@ -36,7 +36,7 @@ nav_order: 2
 </article>
 
 <article class="research-entry">
-  <h4>The Long Shadow of Destruction: Early-Life War Exposure, Cohort Collapse, and Intergenerational Persistence</h4>
+  <h4>The Long Shadow of Destruction: Early-Life War Exposure, Cohort Collapse, and Policy Remediation</h4>
   <p class="authors">with Wei Huang, Lintong Li, and Luoqi Yuan.</p>
 </article>
 
