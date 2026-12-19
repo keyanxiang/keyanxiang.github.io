@@ -28,14 +28,14 @@ B.A. in Economics · September 2018–June 2022
 
 ## Conferences and Presentations
 
-- **2026** — Applied Economics Doctoral Forum (SUFE, Outstanding Paper); China Association of Labor Science Annual Conference (CUEB, Third Prize); China Health Economics Forum (JNU); Graduate Forum on Social Security (SUFE, First Prize); China Economics Annual Conference (BNU); Chinese Economists Society Annual Conference (SWUFE); Annual Conference of the China Population Association (ZUEL).
+- **2026** — Guangzhou Workshop for Early-Career Applied Economists (JNU, Best Paper); Applied Economics Doctoral Forum (SUFE, Outstanding Paper); Graduate Forum on Social Security (SUFE, First Prize); China Association of Labor Science Annual Conference (CUEB, Third Prize); CCER-NCER Conference (PKU); AASLE (PKU); China Health Economics Forum (JNU); China Economics Annual Conference (BNU); Chinese Economists Society Annual Conference (SWUFE); China Population Association Annual Conference (ZUEL).
 - **2025** — International Symposium on Contemporary Labor Economics (XMU); China Young Economists Forum (SWUFE); Xiangzhang Economics English Forum (GDUFS); YES Guangzhou Forum (SCNU).
 - **2021** — National Development Youth Forum (PKU, First Prize); Annual Conference of Labor Economics (SCU).
 
 ## Academic and professional service
 
 **Referee service**  
-_Journal of Economic Behavior & Organization_; _Journal of Population Economics_; _Journal of Happiness Studies_; _China Economic Review_; _Economics of Transition and Institutional Change_; _Journal of Asian Economics_; _《经济学（季刊）》_; _《世界经济》_.
+_Journal of Population Economics_; _Journal of Economic Behavior & Organization_; _Journal of Happiness Studies_; _China Economic Review_; _Economics of Transition and Institutional Change_; _Journal of Asian Economics_; _《经济学（季刊）》_; _《世界经济》_.
 
 **Conference service**  
 Submission reviewer and conference volunteer: China Annual Conference of Economics (2024), National Development Youth Forum (2023–2026), and CCER Summer Institute (2023–2025).
